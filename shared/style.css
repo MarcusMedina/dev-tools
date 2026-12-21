@@ -19,3 +19,5 @@ output.big{display:block;font-size:1.3rem;overflow-wrap:anywhere;padding:.5rem 0
 table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.3rem .5rem .3rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}th{color:var(--mut);font-weight:normal;width:38%}
 .error{color:var(--bad)}canvas{max-width:100%;height:auto}
 .tools{list-style:none;padding:0}.tools a{font-weight:600}
+pre.code{white-space:pre;overflow-x:auto;background:#161b22;color:#e6edf3;border-radius:8px;padding:.8rem;font-size:.85rem;tab-size:4}
+.tok-keyword{color:#ff7b72}.tok-type{color:#ffa657}.tok-method{color:#d2a8ff}.tok-string{color:#a5d6ff}.tok-number{color:#79c0ff}.tok-comment{color:#8b949e}.tok-annotation{color:#7ee787}

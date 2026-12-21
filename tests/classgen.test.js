@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { generate } from '../classgen/logic.js';
+import { generate, javaType } from '../classgen/logic.js';
+import { templates } from '../classgen/templates.js';
+import { tokenize } from '../classgen/highlight.js';
 
 const base = { className: 'Person', namespace: 'demo', properties: 'string Name\nint Age', methods: 'void Save()\nint Score(int bonus)', compareBy: 'name', constructor: true, builder: true };
 
@@ -31,4 +33,26 @@ test('interface and abstract base are separate files', () => {
 
 test('a method cannot clash with generated members', () => {
   assert.throws(() => generate('csharp', { ...base, disposable: true, methods: 'void Dispose()' }), /duplicate/);
+});
+
+test('id variants', () => {
+  const cs = generate('csharp', { ...base, id: 'mongo' })[0].code;
+  assert.ok(cs.includes('[BsonId]') && cs.includes('using MongoDB.Bson;') && cs.includes('public Person(string name, int age)'));
+  assert.ok(generate('csharp', { ...base, id: 'guid' })[0].code.includes('Guid.NewGuid()'));
+  const java = generate('java', { ...base, id: 'mongo' })[0].code;
+  assert.ok(java.includes('@BsonId') && java.includes('private ObjectId id;'));
+  assert.throws(() => generate('csharp', { ...base, id: 'int', properties: 'int Id\nstring Name' }), /duplicate/);
+});
+
+test('C# types are translated for Java', () => {
+  assert.equal(javaType('List<int>'), 'List<Integer>');
+  assert.equal(javaType('Dictionary<string, bool>'), 'Dictionary<String, Boolean>');
+  assert.equal(javaType('DateTime?'), 'LocalDateTime');
+  assert.equal(javaType('int?'), 'Integer');
+});
+
+test('highlighting never changes the code', () => {
+  for (const t of Object.values(templates)) for (const lang of ['csharp', 'java'])
+    for (const { code } of generate(lang, { ...t, constructor: true, builder: true, tostring: true, id: 'mongo' }))
+      assert.equal(tokenize(code).map(([text]) => text).join(''), code);
 });
