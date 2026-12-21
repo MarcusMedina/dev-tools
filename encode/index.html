@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Encode and hash | dev-tools</title>
+<meta name="description" content="Base64, URL encoding and SHA hashes.">
+<link rel="canonical" href="https://marcusmedina.github.io/dev-tools/encode/">
+<meta property="og:title" content="Encode and hash">
+<meta property="og:description" content="Base64, URL encoding and SHA hashes.">
+<meta property="og:url" content="https://marcusmedina.github.io/dev-tools/encode/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../shared/style.css">
+<script type="module" src="ui.js"></script>
+</head>
+<body data-site="dev-tools">
+<div class="wrap">
+<header><a href="../" data-i18n="home">All tools</a>
+<span><button id="theme" type="button" data-i18n="theme">Theme</button> <button id="lang" type="button" data-i18n="lang">Svenska</button></span></header>
+<main>
+<h1 data-i18n="title">Encode and hash</h1>
+<p class="lead" data-i18n="lead">Base64, URL encoding and SHA hashes.</p>
+<div class="card"><label for="operation" data-i18n="operation"></label><select id="operation"><option value="base64enc" data-i18n="base64enc"></option><option value="base64urlenc" data-i18n="base64urlenc"></option><option value="base64dec" data-i18n="base64dec"></option><option value="urlenc" data-i18n="urlenc"></option><option value="urldec" data-i18n="urldec"></option><option>SHA-256</option><option>SHA-384</option><option>SHA-512</option><option>SHA-1</option></select><label for="input" data-i18n="input"></label><textarea id="input" spellcheck="false" ></textarea><p class="error" id="error" role="alert"></p><pre id="output"></pre><button type="button" id="copy" data-i18n="copy"></button></div><p class="note" data-i18n="note"></p>
+</main>
+<footer><a href="https://github.com/MarcusMedina/dev-tools" data-i18n="source">Source code (MIT)</a></footer>
+</div>
+</body>
+</html>

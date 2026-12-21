@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Regex tester | dev-tools</title>
+<meta name="description" content="Live JavaScript regex matches.">
+<link rel="canonical" href="https://marcusmedina.github.io/dev-tools/regex/">
+<meta property="og:title" content="Regex tester">
+<meta property="og:description" content="Live JavaScript regex matches.">
+<meta property="og:url" content="https://marcusmedina.github.io/dev-tools/regex/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../shared/style.css">
+<script type="module" src="ui.js"></script>
+</head>
+<body data-site="dev-tools">
+<div class="wrap">
+<header><a href="../" data-i18n="home">All tools</a>
+<span><button id="theme" type="button" data-i18n="theme">Theme</button> <button id="lang" type="button" data-i18n="lang">Svenska</button></span></header>
+<main>
+<h1 data-i18n="title">Regex tester</h1>
+<p class="lead" data-i18n="lead">Live JavaScript regex matches.</p>
+<div class="card"><label for="pattern" data-i18n="pattern"></label><input type="text" id="pattern" value="" autocomplete="off" spellcheck="false"><label for="flags" data-i18n="flags"></label><input type="text" id="flags" value="g" autocomplete="off" spellcheck="false"><label for="text" data-i18n="text"></label><textarea id="text" spellcheck="false" ></textarea><p class="error" id="error" role="alert"></p><p id="status" role="status"></p><pre id="output"></pre></div><p class="note" data-i18n="note"></p>
+</main>
+<footer><a href="https://github.com/MarcusMedina/dev-tools" data-i18n="source">Source code (MIT)</a></footer>
+</div>
+</body>
+</html>

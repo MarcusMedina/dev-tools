@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>JSON formatter | dev-tools</title>
+<meta name="description" content="Validate, format and minify JSON.">
+<link rel="canonical" href="https://marcusmedina.github.io/dev-tools/json/">
+<meta property="og:title" content="JSON formatter">
+<meta property="og:description" content="Validate, format and minify JSON.">
+<meta property="og:url" content="https://marcusmedina.github.io/dev-tools/json/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../shared/style.css">
+<script type="module" src="ui.js"></script>
+</head>
+<body data-site="dev-tools">
+<div class="wrap">
+<header><a href="../" data-i18n="home">All tools</a>
+<span><button id="theme" type="button" data-i18n="theme">Theme</button> <button id="lang" type="button" data-i18n="lang">Svenska</button></span></header>
+<main>
+<h1 data-i18n="title">JSON formatter</h1>
+<p class="lead" data-i18n="lead">Validate, format and minify JSON.</p>
+<div class="card"><label for="input" data-i18n="input"></label><textarea id="input" spellcheck="false" ></textarea><label class="check"><input type="checkbox" id="sort"><span data-i18n="sort"></span></label><div class="row"><button class="primary" type="button" id="format" data-i18n="format"></button><button type="button" id="minify" data-i18n="minify"></button><button type="button" id="copy" data-i18n="copy"></button></div><p class="error" id="error" role="alert"></p><p class="note" id="status" role="status"></p><pre id="output"></pre></div>
+</main>
+<footer><a href="https://github.com/MarcusMedina/dev-tools" data-i18n="source">Source code (MIT)</a></footer>
+</div>
+</body>
+</html>

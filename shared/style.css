@@ -1,0 +1,21 @@
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1c1c1a;--mut:#63635e;--line:#dcdcd5;--acc:#0f6b5c;--accfg:#fff;--bad:#a8231a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121312;--card:#1b1d1c;--fg:#ececea;--mut:#a0a29d;--line:#323533;--acc:#5fd0b9;--accfg:#06201b;--bad:#ff8a7f}}
+:root[data-theme=dark]{--bg:#121312;--card:#1b1d1c;--fg:#ececea;--mut:#a0a29d;--line:#323533;--acc:#5fd0b9;--accfg:#06201b;--bad:#ff8a7f}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:1rem}
+header{display:flex;justify-content:space-between;gap:.5rem;align-items:center}
+a{color:var(--acc)}h1{margin:.8rem 0 .2rem;font-size:1.6rem}h2{font-size:1.1rem}
+p.lead,.note,footer{color:var(--mut)}.note,footer{font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0}
+label{display:block;margin:.6rem 0 .2rem}label.check{display:flex;gap:.5rem;align-items:center;margin:.3rem 0}
+input,select,textarea,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.5rem .7rem;max-width:100%}
+input[type=text],textarea{width:100%}textarea,pre,.mono,output.big{font-family:ui-monospace,monospace}
+textarea{min-height:8rem;resize:vertical}input[type=range]{width:100%;padding:0;accent-color:var(--acc)}
+button{cursor:pointer}button.primary{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.6rem 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:.5rem 0}
+output.big{display:block;font-size:1.3rem;overflow-wrap:anywhere;padding:.5rem 0}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.3rem .5rem .3rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}th{color:var(--mut);font-weight:normal;width:38%}
+.error{color:var(--bad)}canvas{max-width:100%;height:auto}
+.tools{list-style:none;padding:0}.tools a{font-weight:600}

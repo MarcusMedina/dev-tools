@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>GUID generator | dev-tools</title>
+<meta name="description" content="UUID version 4 and 7.">
+<link rel="canonical" href="https://marcusmedina.github.io/dev-tools/guid/">
+<meta property="og:title" content="GUID generator">
+<meta property="og:description" content="UUID version 4 and 7.">
+<meta property="og:url" content="https://marcusmedina.github.io/dev-tools/guid/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../shared/style.css">
+<script type="module" src="ui.js"></script>
+</head>
+<body data-site="dev-tools">
+<div class="wrap">
+<header><a href="../" data-i18n="home">All tools</a>
+<span><button id="theme" type="button" data-i18n="theme">Theme</button> <button id="lang" type="button" data-i18n="lang">Svenska</button></span></header>
+<main>
+<h1 data-i18n="title">GUID generator</h1>
+<p class="lead" data-i18n="lead">UUID version 4 and 7.</p>
+<div class="card"><label for="version" data-i18n="version"></label><select id="version"><option value="4">v4</option><option value="7">v7</option></select><label for="count" data-i18n="count"></label><input type="number" id="count" min="1" max="1000" value="5"><label class="check"><input type="checkbox" id="upper"><span data-i18n="upper"></span></label><label class="check"><input type="checkbox" id="hyphens" checked><span data-i18n="hyphens"></span></label><div class="row"><button class="primary" type="button" id="new" data-i18n="new"></button><button type="button" id="copy" data-i18n="copy"></button></div><pre id="output"></pre></div>
+</main>
+<footer><a href="https://github.com/MarcusMedina/dev-tools" data-i18n="source">Source code (MIT)</a></footer>
+</div>
+</body>
+</html>

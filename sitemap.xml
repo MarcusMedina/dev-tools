@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://marcusmedina.github.io/dev-tools/</loc></url>
+  <url><loc>https://marcusmedina.github.io/dev-tools/jwt/</loc></url>
+  <url><loc>https://marcusmedina.github.io/dev-tools/json/</loc></url>
+  <url><loc>https://marcusmedina.github.io/dev-tools/encode/</loc></url>
+  <url><loc>https://marcusmedina.github.io/dev-tools/guid/</loc></url>
+  <url><loc>https://marcusmedina.github.io/dev-tools/regex/</loc></url>
+  <url><loc>https://marcusmedina.github.io/dev-tools/cron/</loc></url>
+  <url><loc>https://marcusmedina.github.io/dev-tools/timestamp/</loc></url>
+</urlset>
