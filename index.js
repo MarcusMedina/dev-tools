@@ -17,7 +17,9 @@ initPage({
     "cron": "Cron explainer",
     "cron-d": "Fields and next run times.",
     "timestamp": "Timestamp converter",
-    "timestamp-d": "Unix time, ISO 8601 and .NET ticks."
+    "timestamp-d": "Unix time, ISO 8601 and .NET ticks.",
+    "classgen": "C# / Java class generator",
+    "classgen-d": "Classes with constructor, compare and builder."
   },
   "sv": {
     "title": "Utvecklarverktyg",
@@ -35,6 +37,8 @@ initPage({
     "cron": "Cron-förklarare",
     "cron-d": "Fält och nästa körtider.",
     "timestamp": "Tidsstämplar",
-    "timestamp-d": "Unix-tid, ISO 8601 och .NET-ticks."
+    "timestamp-d": "Unix-tid, ISO 8601 och .NET-ticks.",
+    "classgen": "Klassgenerator",
+    "classgen-d": "Klasser med konstruktor, jämförelse och builder."
   }
 });
