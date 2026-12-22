@@ -9,4 +9,3 @@
 - [Regex tester](https://marcusmedina.github.io/dev-tools/regex/): Live JavaScript regex matches.
 - [Cron explainer](https://marcusmedina.github.io/dev-tools/cron/): Fields and next run times.
 - [Timestamp converter](https://marcusmedina.github.io/dev-tools/timestamp/): Unix time, ISO 8601 and .NET ticks.
-- [C# / Java class generator](https://marcusmedina.github.io/dev-tools/classgen/): Classes with constructor, compare and builder.

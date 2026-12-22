@@ -2,6 +2,8 @@ import { initPage } from './shared/app.js';
 
 initPage({
   "en": {
+    "codetools": "Code templates",
+    "codetools-d": "Class generator, design patterns and algorithms.",
     "title": "Developer tools",
     "lead": "Everyday developer tools that keep your data in the browser.",
     "jwt": "JWT decoder",
@@ -17,11 +19,11 @@ initPage({
     "cron": "Cron explainer",
     "cron-d": "Fields and next run times.",
     "timestamp": "Timestamp converter",
-    "timestamp-d": "Unix time, ISO 8601 and .NET ticks.",
-    "classgen": "C# / Java class generator",
-    "classgen-d": "Classes with constructor, compare and builder."
+    "timestamp-d": "Unix time, ISO 8601 and .NET ticks."
   },
   "sv": {
+    "codetools": "Kodmallar",
+    "codetools-d": "Klassgenerator, designmönster och algoritmer.",
     "title": "Utvecklarverktyg",
     "lead": "Vardagsverktyg för utvecklare där din data stannar i webbläsaren.",
     "jwt": "JWT-avkodare",
@@ -37,8 +39,6 @@ initPage({
     "cron": "Cron-förklarare",
     "cron-d": "Fält och nästa körtider.",
     "timestamp": "Tidsstämplar",
-    "timestamp-d": "Unix-tid, ISO 8601 och .NET-ticks.",
-    "classgen": "Klassgenerator",
-    "classgen-d": "Klasser med konstruktor, jämförelse och builder."
+    "timestamp-d": "Unix-tid, ISO 8601 och .NET-ticks."
   }
 });
